@@ -1,0 +1,47 @@
+[
+  {
+    "model": "billing.subscriptionplan",
+    "pk": "8be847f6-f31f-4d8d-ac53-b70a42f7e3b0",
+    "fields": {
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "name": "Free Plan",
+      "tier": "FREE",
+      "monthly_price": "0.00",
+      "annual_price": "0.00",
+      "max_members": 20,
+      "ai_insights_enabled": false,
+      "priority_support": false
+    }
+  },
+  {
+    "model": "billing.subscriptionplan",
+    "pk": "4446d431-d700-470d-b8c4-bfe572ba4738",
+    "fields": {
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "name": "Basic Plan",
+      "tier": "BASIC",
+      "monthly_price": "2500.00",
+      "annual_price": "25000.00",
+      "max_members": 100,
+      "ai_insights_enabled": false,
+      "priority_support": false
+    }
+  },
+  {
+    "model": "billing.subscriptionplan",
+    "pk": "54db2e66-112a-47dd-8d9a-10ad6024aa18",
+    "fields": {
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "name": "Premium Plan",
+      "tier": "PREMIUM",
+      "monthly_price": "5000.00",
+      "annual_price": "50000.00",
+      "max_members": 500,
+      "ai_insights_enabled": true,
+      "priority_support": true
+    }
+  }
+]
